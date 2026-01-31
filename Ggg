@@ -1,0 +1,45 @@
+index.html
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لعبة تجميع النقاط</title>
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        background: #111;
+        color: white;
+        margin-top: 100px;
+    }
+    button {
+        font-size: 20px;
+        padding: 15px 30px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h1>🎮 لعبة تجميع النقاط</h1>
+<h2>النقاط: <span id="score">0</span></h2>
+<h3>المستوى: <span id="level">1</span></h3>
+
+<button onclick="addPoint()">اضغط هنا</button>
+
+<script>
+let score = 0;
+let level = 1;
+
+function addPoint() {
+    score++;
+    if (score % 10 === 0) {
+        level++;
+    }
+    document.getElementById("score").innerText = score;
+    document.getElementById("level").innerText = level;
+}
+</script>
+
+</body>
+</html>
